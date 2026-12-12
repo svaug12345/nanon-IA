@@ -1,0 +1,9 @@
+# Fichiers créés par le système, à ne pas publier
+.DS_Store
+Thumbs.db
+desktop.ini
+# Secrets et fichiers de travail du relais Cloudflare
+.env
+.dev.vars
+.wrangler/
+node_modules/
